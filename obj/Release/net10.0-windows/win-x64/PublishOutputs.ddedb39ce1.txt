@@ -1,0 +1,2 @@
+C:\InstalledAppsExplorer\InstalledAppsExplorerCLI\bin\Release\net10.0-windows\win-x64\publish\InstalledAppsExplorerCLI.pdb
+C:\InstalledAppsExplorer\InstalledAppsExplorerCLI\bin\Release\net10.0-windows\win-x64\publish\InstalledAppsExplorerCLI.exe
